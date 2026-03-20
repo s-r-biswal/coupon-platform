@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/common-lib/pom.xml" />
+        <option value="$PROJECT_DIR$/api-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/coupon-servicve/pom.xml" />
+        <option value="$PROJECT_DIR$/startech-service/pom.xml" />
+        <option value="$PROJECT_DIR$/wise-service/pom.xml" />
+        <option value="$PROJECT_DIR$/people-service/pom.xml" />
+        <option value="$PROJECT_DIR$/redemption-consumer/pom.xml" />
+        <option value="$PROJECT_DIR$/infra/pom.xml" />
+        <option value="$PROJECT_DIR$/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_24" default="true" project-jdk-name="corretto-24" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

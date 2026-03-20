@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="coupon-service" />
+        <module name="people-service" />
+        <module name="redemption-consumer" />
+        <module name="api-gateway" />
+        <module name="common-lib" />
+        <module name="startech-service" />
+        <module name="wise-service" />
+        <module name="infra" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
