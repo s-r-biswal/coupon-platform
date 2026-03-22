@@ -1,0 +1,28 @@
+coupon:
+  service:
+    base-url: http://coupon-service:8081
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      couponService:
+        failure-rate-threshold: 50
+  timelimiter:
+    instances:
+      couponService:
+        timeout-duration: 2s
+  retry:
+    instances:
+      couponService:
+        max-attempts: 3
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/startech_db
+    username: user
+    password: pass
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+

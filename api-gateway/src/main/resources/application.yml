@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: coupon
+          uri: http://localhost:8081
+          predicates:
+            - Path=/coupon/**
+
+        - id: star
+          uri: http://localhost:8082
+          predicates:
+            - Path=/star/**
+
+        - id: wise
+          uri: http//localhost:8083
+          predicates:
+          - Path=/wise/**
+
+        - id: people
+          uri: http://localhost:8084
+          predicates:
+            - Path=/people/**
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
